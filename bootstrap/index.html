@@ -1,46 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-    <title>Document</title>
+    <title>Biblioteca - Livros em destaque</title>
+    <!-- CSS do Bootstrap 5.3 (por CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-    <h1>Introdução ao Bootstrap</h1>
-    <h2>teste</h2>
-    <button type="button" class="btn-solid theme-primary">Primary</button>
-<button type="button" class="btn-outline theme-primary">Primary</button>
-<button type="button" class="btn-subtle theme-primary">Primary</button>
-<button type="button" class="btn-text theme-primary">Primary</button>
-<button type="button" class="btn-solid theme-accent">Accent</button>
-<button type="button" class="btn-outline theme-accent">Accent</button>
-<button type="button" class="btn-subtle theme-accent">Accent</button>
-<button type="button" class="btn-text theme-accent">Accent</button>
-<button type="button" class="btn-solid theme-success">Success</button>
-<button type="button" class="btn-outline theme-success">Success</button>
-<button type="button" class="btn-subtle theme-success">Success</button>
-<button type="button" class="btn-text theme-success">Success</button>
-<button type="button" class="btn-solid theme-danger">Danger</button>
-<button type="button" class="btn-outline theme-danger">Danger</button>
-<button type="button" class="btn-subtle theme-danger">Danger</button>
-<button type="button" class="btn-text theme-danger">Danger</button>
-<button type="button" class="btn-solid theme-warning">Warning</button>
-<button type="button" class="btn-outline theme-warning">Warning</button>
-<button type="button" class="btn-subtle theme-warning">Warning</button>
-<button type="button" class="btn-text theme-warning">Warning</button>
-<button type="button" class="btn-solid theme-info">Info</button>
-<button type="button" class="btn-outline theme-info">Info</button>
-<button type="button" class="btn-subtle theme-info">Info</button>
-<button type="button" class="btn-text theme-info">Info</button>
-<button type="button" class="btn-solid theme-inverse">Inverse</button>
-<button type="button" class="btn-outline theme-inverse">Inverse</button>
-<button type="button" class="btn-subtle theme-inverse">Inverse</button>
-<button type="button" class="btn-text theme-inverse">Inverse</button>
-<button type="button" class="btn-solid theme-secondary">Secondary</button>
-<button type="button" class="btn-outline theme-secondary">Secondary</button>
-<button type="button" class="btn-subtle theme-secondary">Secondary</button>
-<button type="button" class="btn-text theme-secondary">Secondary</button>
+<body class="bg-light">
+
+    <!-- Barra de navegação simples -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Biblioteca</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#livros">Livros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Secção principal (hero) -->
+    <header class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Descobre a tua próxima leitura</h1>
+            <p class="lead mt-3">Clássicos, romances e histórias para todos os gostos. Escolhe um livro e começa hoje.</p>
+            <a href="#livros" class="btn btn-light btn-lg mt-2">Ver livros em destaque</a>
+        </div>
+    </header>
+
+    <main class="container py-4">
+        <!-- Alerta de disponibilidade -->
+        <div class="alert alert-success text-center" role="alert">
+            Boa notícia: os três livros em destaque estão <strong>disponíveis</strong> para empréstimo esta semana.
+        </div>
+
+        <!-- Cartões dos livros -->
+        <section id="livros" class="py-3">
+            <h2 class="text-center fw-bold mb-4">Livros em destaque</h2>
+            <div class="row g-4">
+
+                <!-- Livro 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Clássico</span>
+                            <span class="badge bg-success mb-2">Disponível</span>
+                            <h3 class="card-title h5">Os Maias</h3>
+                            <p class="card-text text-muted">Eça de Queirós</p>
+                            <p class="card-text">Um retrato brilhante da sociedade lisboeta do século XIX, com humor e crítica social.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <a href="#" class="btn btn-primary w-100">Reservar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Livro 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">Romance</span>
+                            <span class="badge bg-success mb-2">Disponível</span>
+                            <h3 class="card-title h5">Ensaio sobre a Cegueira</h3>
+                            <p class="card-text text-muted">José Saramago</p>
+                            <p class="card-text">Uma história intensa sobre humanidade e solidariedade quando todos perdem a visão.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <a href="#" class="btn btn-primary w-100">Reservar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Livro 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <span class="badge bg-info text-dark mb-2">Juvenil</span>
+                            <span class="badge bg-success mb-2">Disponível</span>
+                            <h3 class="card-title h5">O Principezinho</h3>
+                            <p class="card-text text-muted">Antoine de Saint-Exupéry</p>
+                            <p class="card-text">Uma fábula poética e intemporal sobre amizade, amor e o que é essencial na vida.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <a href="#" class="btn btn-primary w-100">Reservar</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pequena secção sobre -->
+        <section id="sobre" class="text-center py-4">
+            <h2 class="fw-bold">Sobre a biblioteca</h2>
+            <p class="text-muted">Uma página simples feita com Bootstrap 5.3, ideal para aprender HTML e classes utilitárias.</p>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">Biblioteca - Feito com Bootstrap 5.3</p>
+    </footer>
+
+    <!-- JavaScript do Bootstrap (para o menu no telemóvel) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
