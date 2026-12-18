@@ -92,7 +92,7 @@
         </div>
     </div>
 
-    <!-- Modal de reserva com formulário simples -->
+    <!-- Modal de reserva -->
     <div class="modal fade" id="modalReserva" tabindex="-1" aria-labelledby="tituloReserva" aria-hidden="true">
         <div class="modal-dialog">
             <div class="modal-content">
@@ -100,15 +100,20 @@
                     <h2 class="modal-title fs-5" id="tituloReserva">Reservar mesa</h2>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
                 </div>
-                <div class="modal-body text-start">
-                    <form>
+                <!-- Formulário Netlify Forms -->
+                <form name="reserva" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="reserva">
+                    <!-- Campo escondido anti-spam (honeypot) -->
+                    <p class="d-none"><label>Não preencher: <input name="bot-field"></label></p>
+                    <div class="modal-body text-start">
                         <div class="mb-3">
                             <label class="form-label" for="nome">Nome</label>
-                            <input class="form-control" id="nome" type="text" placeholder="O teu nome">
+                            <input class="form-control" id="nome" name="nome" type="text" placeholder="O teu nome" required>
                         </div>
                         <div class="mb-3">
                             <label class="form-label" for="pessoas">Número de pessoas</label>
-                            <select class="form-select" id="pessoas">
+                            <select class="form-select" id="pessoas" name="pessoas" required>
+                                <option value="">Escolhe...</option>
                                 <option>2 pessoas</option>
                                 <option>4 pessoas</option>
                                 <option>6 pessoas</option>
@@ -116,14 +121,14 @@
                         </div>
                         <div class="mb-3">
                             <label class="form-label" for="data">Data</label>
-                            <input class="form-control" id="data" type="date">
+                            <input class="form-control" id="data" name="data" type="date" required>
                         </div>
-                    </form>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
-                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Confirmar reserva</button>
-                </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn btn-success">Confirmar reserva</button>
+                    </div>
+                </form>
             </div>
         </div>
     </div>
