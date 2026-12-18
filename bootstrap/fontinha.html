@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quinta da Fontinha - Celorico de Basto</title>
+    <meta name="description" content="Quinta da Fontinha, em Celorico de Basto: restaurante minhoto, alojamento e eventos num ambiente rústico e acolhedor.">
+    <!-- Bootstrap 5.3 por CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Pequenos estilos: verde e creme -->
+    <style>
+        body { background-color: #f7f2e7; color: #2f2a24; }
+        .verde { background-color: #234d2c; }
+        .texto-verde { color: #234d2c; }
+        .hero { background: linear-gradient(rgba(35, 77, 44, .88), rgba(35, 77, 44, .88)); }
+        .cartao { border: 0; border-radius: 1rem; }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark verde sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Quinta da Fontinha</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#restaurante">Restaurante</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#alojamento">Alojamento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contactos">Contactos</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <button class="btn btn-warning fw-semibold" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservar</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero text-white text-center py-5">
+        <div class="container py-4">
+            <span class="badge bg-warning text-dark mb-3">Celorico de Basto · Minho</span>
+            <h1 class="display-4 fw-bold">Quinta da Fontinha</h1>
+            <p class="lead mx-auto" style="max-width: 720px;">Sabores tradicionais minhotos, descanso no campo e momentos especiais em família, num ambiente rústico e acolhedor.</p>
+            <button class="btn btn-warning btn-lg fw-semibold me-2" data-bs-toggle="modal" data-bs-target="#modalReserva">Fazer reserva</button>
+            <a class="btn btn-outline-light btn-lg" href="#restaurante">Ver restaurante</a>
+        </div>
+    </header>
+
+    <!-- Sobre -->
+    <section id="sobre" class="container py-5">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <h2 class="fw-bold texto-verde">Um refúgio minhoto</h2>
+                <p>A Quinta da Fontinha, em Borba da Montanha, Celorico de Basto, junta a calma do campo à boa mesa do Minho.</p>
+                <p class="text-muted">Aqui encontra restaurante de cozinha tradicional, alojamento acolhedor e espaço para celebrar eventos com quem mais gosta.</p>
+            </div>
+            <div class="col-lg-6">
+                <div class="row g-3 text-center">
+                    <div class="col-4"><div class="card cartao shadow-sm p-3 h-100"><div class="fs-3">🍽️</div><strong>Restaurante</strong><span class="text-muted small">Sabores do Minho</span></div></div>
+                    <div class="col-4"><div class="card cartao shadow-sm p-3 h-100"><div class="fs-3">🛏️</div><strong>Alojamento</strong><span class="text-muted small">Descanso no campo</span></div></div>
+                    <div class="col-4"><div class="card cartao shadow-sm p-3 h-100"><div class="fs-3">🎉</div><strong>Eventos</strong><span class="text-muted small">Momentos especiais</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurante -->
+    <section id="restaurante" class="bg-white py-5">
+        <div class="container">
+            <h2 class="fw-bold texto-verde text-center">Restaurante</h2>
+            <p class="text-muted text-center mb-4">Pratos tradicionais minhotos, feitos com tempo e produtos de qualidade.</p>
+            <div class="row g-4">
+                <!-- Prato 1 -->
+                <div class="col-md-4">
+                    <div class="card cartao shadow-sm h-100">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Especialidade</span>
+                            <h3 class="h5 fw-bold">Cabrito no forno</h3>
+                            <p class="text-muted mb-0">Cabrito assado lentamente no forno, tenro e aromático, como manda a tradição minhota.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Prato 2 -->
+                <div class="col-md-4">
+                    <div class="card cartao shadow-sm h-100">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Do mar</span>
+                            <h3 class="h5 fw-bold">Polvo à lagareiro</h3>
+                            <p class="text-muted mb-0">Polvo macio com batatas a murro, azeite generoso e alho, simples e delicioso.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Prato 3 -->
+                <div class="col-md-4">
+                    <div class="card cartao shadow-sm h-100">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">Da terra</span>
+                            <h3 class="h5 fw-bold">Posta de vitela</h3>
+                            <p class="text-muted mb-0">Posta suculenta grelhada no ponto, acompanhada de guarnições caseiras.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservar mesa</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alojamento -->
+    <section id="alojamento" class="container py-5">
+        <h2 class="fw-bold texto-verde text-center">Alojamento</h2>
+        <p class="text-muted text-center mb-4">Durma rodeado de verde e acorde com o sossego do campo minhoto.</p>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card cartao shadow-sm h-100"><div class="card-body">
+                    <h3 class="h5 fw-bold">Quartos acolhedores</h3>
+                    <p class="text-muted mb-0">Quartos confortáveis, ideais para casais e famílias que procuram descansar.</p>
+                </div></div>
+            </div>
+            <div class="col-md-6">
+                <div class="card cartao shadow-sm h-100"><div class="card-body">
+                    <h3 class="h5 fw-bold">Estadias em grupo</h3>
+                    <p class="text-muted mb-0">Perfeito para fins de semana em família ou com amigos, junto ao restaurante.</p>
+                </div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eventos -->
+    <section id="eventos" class="bg-white py-5">
+        <div class="container">
+            <h2 class="fw-bold texto-verde text-center">Eventos</h2>
+            <p class="text-muted text-center mb-4">Celebre connosco os seus momentos mais importantes.</p>
+            <div class="row g-4 text-center">
+                <div class="col-md-4"><div class="card cartao shadow-sm h-100 p-3"><div class="fs-2">💍</div><h3 class="h5 fw-bold">Casamentos</h3><p class="text-muted mb-0">Um cenário campestre e elegante para o grande dia.</p></div></div>
+                <div class="col-md-4"><div class="card cartao shadow-sm h-100 p-3"><div class="fs-2">🎂</div><h3 class="h5 fw-bold">Aniversários</h3><p class="text-muted mb-0">Festas em família com boa comida e muito espaço.</p></div></div>
+                <div class="col-md-4"><div class="card cartao shadow-sm h-100 p-3"><div class="fs-2">🤝</div><h3 class="h5 fw-bold">Encontros</h3><p class="text-muted mb-0">Reuniões e convívios de grupos e empresas.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contactos -->
+    <section id="contactos" class="container py-5 text-center">
+        <h2 class="fw-bold texto-verde">Contactos</h2>
+        <p class="mb-1">Rua da Fontinha, Lugar de Barrega, Borba da Montanha, 4890-104 Celorico de Basto</p>
+        <p class="fs-5">Telefone: <a class="texto-verde fw-bold text-decoration-none" href="tel:+351916015282">916 015 282</a></p>
+        <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#modalReserva">Pedir reserva</button>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="verde text-white text-center py-4">
+        <p class="fw-bold mb-1">Quinta da Fontinha</p>
+        <p class="small mb-0">Rua da Fontinha, Lugar de Barrega, Borba da Montanha, 4890-104 Celorico de Basto · 916 015 282</p>
+    </footer>
+
+    <!-- Modal de reserva (Netlify Forms) -->
+    <div class="modal fade" id="modalReserva" tabindex="-1" aria-labelledby="tituloReserva" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="tituloReserva">Reserva - Quinta da Fontinha</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <form name="reserva-fontinha" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="reserva-fontinha">
+                    <!-- Campo escondido anti-spam -->
+                    <p class="d-none"><label>Não preencher: <input name="bot-field"></label></p>
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label class="form-label" for="nome">Nome</label>
+                            <input class="form-control" id="nome" name="nome" type="text" placeholder="O seu nome" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="telefone">Telefone</label>
+                            <input class="form-control" id="telefone" name="telefone" type="tel" placeholder="9xx xxx xxx" required>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label" for="tipo">Tipo de reserva</label>
+                                <select class="form-select" id="tipo" name="tipo" required>
+                                    <option value="">Escolha...</option>
+                                    <option>Restaurante</option>
+                                    <option>Alojamento</option>
+                                    <option>Evento</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label" for="pessoas">Número de pessoas</label>
+                                <input class="form-control" id="pessoas" name="pessoas" type="number" min="1" placeholder="2" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="data">Data</label>
+                            <input class="form-control" id="data" name="data" type="date" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="mensagem">Mensagem (opcional)</label>
+                            <textarea class="form-control" id="mensagem" name="mensagem" rows="3" placeholder="Algum pedido especial?"></textarea>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn btn-success">Enviar reserva</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
