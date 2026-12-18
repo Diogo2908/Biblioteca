@@ -4,16 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quinta da Fontinha - Celorico de Basto</title>
-    <meta name="description" content="Quinta da Fontinha, em Celorico de Basto: restaurante minhoto, alojamento e eventos num ambiente rústico e acolhedor.">
+    <meta name="description" content="Quinta da Fontinha, Celorico de Basto: restaurante minhoto, estadias, piscina e eventos.">
     <!-- Bootstrap 5.3 por CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Pequenos estilos: verde e creme -->
+    <!-- Estilos curtos: verde e creme -->
     <style>
         body { background-color: #f7f2e7; color: #2f2a24; }
         .verde { background-color: #234d2c; }
         .texto-verde { color: #234d2c; }
-        .hero { background: linear-gradient(rgba(35, 77, 44, .88), rgba(35, 77, 44, .88)); }
-        .cartao { border: 0; border-radius: 1rem; }
+        .hero { position: relative; }
+        .hero img { width: 100%; height: 560px; object-fit: cover; }
+        .hero-texto { position: absolute; inset: 0; background: rgba(20, 45, 26, .55); }
+        .foto { width: 100%; height: 230px; object-fit: cover; }
+        .foto-galeria { width: 100%; height: 210px; object-fit: cover; }
+        .cartao { border: 0; border-radius: 1rem; overflow: hidden; }
+        section { scroll-margin-top: 80px; }
     </style>
 </head>
 <body>
@@ -28,26 +33,30 @@
             <div class="collapse navbar-collapse" id="menu">
                 <ul class="navbar-nav ms-auto align-items-lg-center">
                     <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
                     <li class="nav-item"><a class="nav-link" href="#restaurante">Restaurante</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#alojamento">Alojamento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#estadias">Estadias</a></li>
                     <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contactos">Contactos</a></li>
                     <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
-                        <button class="btn btn-warning fw-semibold" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservar</button>
+                        <button class="btn btn-warning fw-semibold" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservar mesa</button>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- Hero -->
-    <header class="hero text-white text-center py-5">
-        <div class="container py-4">
-            <span class="badge bg-warning text-dark mb-3">Celorico de Basto · Minho</span>
-            <h1 class="display-4 fw-bold">Quinta da Fontinha</h1>
-            <p class="lead mx-auto" style="max-width: 720px;">Sabores tradicionais minhotos, descanso no campo e momentos especiais em família, num ambiente rústico e acolhedor.</p>
-            <button class="btn btn-warning btn-lg fw-semibold me-2" data-bs-toggle="modal" data-bs-target="#modalReserva">Fazer reserva</button>
-            <a class="btn btn-outline-light btn-lg" href="#restaurante">Ver restaurante</a>
+    <!-- Hero com imagem real do site oficial -->
+    <header class="hero">
+        <img src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00031.jpg" alt="Casa e jardins da Quinta da Fontinha">
+        <div class="hero-texto d-flex align-items-center">
+            <div class="container text-center text-white py-5">
+                <span class="badge bg-warning text-dark mb-3">Celorico de Basto · Minho</span>
+                <h1 class="display-4 fw-bold">Quinta da Fontinha</h1>
+                <p class="lead mx-auto" style="max-width: 720px;">Sabores tradicionais minhotos, estadias no campo e celebrações inesquecíveis.</p>
+                <button class="btn btn-warning btn-lg fw-semibold me-2" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservar mesa</button>
+                <a class="btn btn-outline-light btn-lg" href="https://www.booking.com/hotel/pt/quinta-da-fontinha.html" target="_blank" rel="noopener">Reservar estadia</a>
+            </div>
         </div>
     </header>
 
@@ -56,152 +65,245 @@
         <div class="row align-items-center g-4">
             <div class="col-lg-6">
                 <h2 class="fw-bold texto-verde">Um refúgio minhoto</h2>
-                <p>A Quinta da Fontinha, em Borba da Montanha, Celorico de Basto, junta a calma do campo à boa mesa do Minho.</p>
-                <p class="text-muted">Aqui encontra restaurante de cozinha tradicional, alojamento acolhedor e espaço para celebrar eventos com quem mais gosta.</p>
+                <p>Em Borba da Montanha, Celorico de Basto, a Quinta da Fontinha junta a calma do campo à boa mesa do Minho.</p>
+                <p class="text-muted">Restaurante de gastronomia regional, quartos, bungalows e apartamentos, piscina e espaço para casamentos e batizados.</p>
+                <a class="btn btn-success" href="#estadias">Ver estadias</a>
             </div>
             <div class="col-lg-6">
-                <div class="row g-3 text-center">
-                    <div class="col-4"><div class="card cartao shadow-sm p-3 h-100"><div class="fs-3">🍽️</div><strong>Restaurante</strong><span class="text-muted small">Sabores do Minho</span></div></div>
-                    <div class="col-4"><div class="card cartao shadow-sm p-3 h-100"><div class="fs-3">🛏️</div><strong>Alojamento</strong><span class="text-muted small">Descanso no campo</span></div></div>
-                    <div class="col-4"><div class="card cartao shadow-sm p-3 h-100"><div class="fs-3">🎉</div><strong>Eventos</strong><span class="text-muted small">Momentos especiais</span></div></div>
-                </div>
+                <img class="foto rounded shadow" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00038.jpg" alt="Varanda de bungalow na Quinta da Fontinha">
             </div>
         </div>
     </section>
 
-    <!-- Restaurante -->
-    <section id="restaurante" class="bg-white py-5">
+    <!-- Galeria com imagens reais -->
+    <section id="galeria" class="bg-white py-5">
         <div class="container">
-            <h2 class="fw-bold texto-verde text-center">Restaurante</h2>
-            <p class="text-muted text-center mb-4">Pratos tradicionais minhotos, feitos com tempo e produtos de qualidade.</p>
-            <div class="row g-4">
-                <!-- Prato 1 -->
-                <div class="col-md-4">
-                    <div class="card cartao shadow-sm h-100">
-                        <div class="card-body">
-                            <span class="badge bg-success mb-2">Especialidade</span>
-                            <h3 class="h5 fw-bold">Cabrito no forno</h3>
-                            <p class="text-muted mb-0">Cabrito assado lentamente no forno, tenro e aromático, como manda a tradição minhota.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Prato 2 -->
-                <div class="col-md-4">
-                    <div class="card cartao shadow-sm h-100">
-                        <div class="card-body">
-                            <span class="badge bg-primary mb-2">Do mar</span>
-                            <h3 class="h5 fw-bold">Polvo à lagareiro</h3>
-                            <p class="text-muted mb-0">Polvo macio com batatas a murro, azeite generoso e alho, simples e delicioso.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Prato 3 -->
-                <div class="col-md-4">
-                    <div class="card cartao shadow-sm h-100">
-                        <div class="card-body">
-                            <span class="badge bg-warning text-dark mb-2">Da terra</span>
-                            <h3 class="h5 fw-bold">Posta de vitela</h3>
-                            <p class="text-muted mb-0">Posta suculenta grelhada no ponto, acompanhada de guarnições caseiras.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="text-center mt-4">
-                <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservar mesa</button>
+            <h2 class="fw-bold texto-verde text-center mb-4">Galeria</h2>
+            <div class="row g-3">
+                <div class="col-md-4"><img class="foto-galeria rounded shadow-sm" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00031.jpg" alt="Casa e jardins da quinta"></div>
+                <div class="col-md-4"><img class="foto-galeria rounded shadow-sm" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_uygtd.jpg" alt="Sala do restaurante"></div>
+                <div class="col-md-4"><img class="foto-galeria rounded shadow-sm" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00035.jpg" alt="Quarto da Quinta da Fontinha"></div>
+                <div class="col-md-4"><img class="foto-galeria rounded shadow-sm" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00037.jpg" alt="Alpendre de bungalow em madeira"></div>
+                <div class="col-md-4"><img class="foto-galeria rounded shadow-sm" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_125_FA_Album.jpg" alt="Salão de eventos preparado"></div>
+                <div class="col-md-4"><img class="foto-galeria rounded shadow-sm" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_DSC06741.jpg" alt="Celebração ao ar livre à noite"></div>
             </div>
         </div>
     </section>
 
-    <!-- Alojamento -->
-    <section id="alojamento" class="container py-5">
-        <h2 class="fw-bold texto-verde text-center">Alojamento</h2>
-        <p class="text-muted text-center mb-4">Durma rodeado de verde e acorde com o sossego do campo minhoto.</p>
-        <div class="row g-4">
-            <div class="col-md-6">
-                <div class="card cartao shadow-sm h-100"><div class="card-body">
-                    <h3 class="h5 fw-bold">Quartos acolhedores</h3>
-                    <p class="text-muted mb-0">Quartos confortáveis, ideais para casais e famílias que procuram descansar.</p>
-                </div></div>
+    <!-- Restaurante e menus em tabs -->
+    <section id="restaurante" class="container py-5">
+        <h2 class="fw-bold texto-verde text-center">Restaurante</h2>
+        <p class="text-muted text-center mb-4">Gastronomia regional minhota e vinhos da região.</p>
+        <div class="row g-4 mb-4">
+            <div class="col-lg-5">
+                <img class="foto rounded shadow h-100" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_uygtd.jpg" alt="Interior do restaurante da Quinta da Fontinha">
             </div>
-            <div class="col-md-6">
-                <div class="card cartao shadow-sm h-100"><div class="card-body">
-                    <h3 class="h5 fw-bold">Estadias em grupo</h3>
-                    <p class="text-muted mb-0">Perfeito para fins de semana em família ou com amigos, junto ao restaurante.</p>
-                </div></div>
+            <div class="col-lg-7">
+                <!-- Tabs dos menus -->
+                <ul class="nav nav-tabs" role="tablist">
+                    <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#entradas" type="button">Entradas</button></li>
+                    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#peixe" type="button">Peixe</button></li>
+                    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#carne" type="button">Carne</button></li>
+                    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#sobremesas" type="button">Sobremesas</button></li>
+                    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#menusEventos" type="button">Eventos</button></li>
+                </ul>
+                <div class="tab-content bg-white border border-top-0 rounded-bottom p-3">
+                    <div class="tab-pane fade show active" id="entradas">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Presunto</li>
+                            <li class="list-group-item">Moelas</li>
+                            <li class="list-group-item">Chouriça</li>
+                            <li class="list-group-item">Canapés minhotos</li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane fade" id="peixe">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Bacalhau com batata a murro</li>
+                            <li class="list-group-item">Bacalhau à casa</li>
+                            <li class="list-group-item">Polvo grelhado / à lagareiro</li>
+                            <li class="list-group-item">Filetes</li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane fade" id="carne">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Posta de vitela</li>
+                            <li class="list-group-item">Vitela no forno a lenha</li>
+                            <li class="list-group-item">Cabrito no forno a lenha</li>
+                            <li class="list-group-item">Rojões</li>
+                            <li class="list-group-item">Secretos de porco preto</li>
+                            <li class="list-group-item">Galo de cabidela <span class="badge bg-warning text-dark">por encomenda</span></li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane fade" id="sobremesas">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Bolo de bolacha</li>
+                            <li class="list-group-item">Pudim</li>
+                            <li class="list-group-item">Molotofe</li>
+                            <li class="list-group-item">Mousse de chocolate</li>
+                            <li class="list-group-item">Leite-creme</li>
+                            <li class="list-group-item">Tarte de laranja</li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane fade" id="menusEventos">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Casamentos</li>
+                            <li class="list-group-item">Batizados</li>
+                            <li class="list-group-item">Menus de grupo a combinar</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center">
+            <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservar mesa</button>
+        </div>
+    </section>
+
+    <!-- Estadias -->
+    <section id="estadias" class="bg-white py-5">
+        <div class="container">
+            <h2 class="fw-bold texto-verde text-center">Estadias</h2>
+            <p class="text-muted text-center mb-4">Quartos, bungalows e apartamentos no sossego da aldeia.</p>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card cartao shadow-sm h-100">
+                        <img class="foto" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00035.jpg" alt="Quarto na casa mãe">
+                        <div class="card-body">
+                            <h3 class="h5 fw-bold">Quartos na casa mãe</h3>
+                            <p class="text-muted">Quartos com varanda, standard com vista para a montanha e twin.</p>
+                            <a class="btn btn-success w-100" href="https://www.booking.com/hotel/pt/quinta-da-fontinha.html" target="_blank" rel="noopener">Reservar estadia</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card cartao shadow-sm h-100">
+                        <img class="foto" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00037.jpg" alt="Bungalow O Alpendre">
+                        <div class="card-body">
+                            <h3 class="h5 fw-bold">Bungalows T2 e O Alpendre</h3>
+                            <p class="text-muted">Bungalows rústicos para famílias e suite nupcial O Alpendre.</p>
+                            <a class="btn btn-success w-100" href="https://www.booking.com/hotel/pt/quinta-da-fontinha.html" target="_blank" rel="noopener">Reservar estadia</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card cartao shadow-sm h-100">
+                        <img class="foto" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00034.jpg" alt="Apartamento na Casa da Escola">
+                        <div class="card-body">
+                            <h3 class="h5 fw-bold">Casa da Escola</h3>
+                            <p class="text-muted">Antiga escola primária reabilitada em apartamentos T2 para famílias.</p>
+                            <a class="btn btn-success w-100" href="https://www.booking.com/hotel/pt/quinta-da-fontinha.html" target="_blank" rel="noopener">Reservar estadia</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card cartao shadow-sm h-100">
+                        <img class="foto" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_image00033.jpg" alt="Esplanada e jardins junto à piscina">
+                        <div class="card-body">
+                            <h3 class="h5 fw-bold">Piscina</h3>
+                            <p class="text-muted">Piscina aquecida com tratamento a sal e estacionamento privado.</p>
+                            <a class="btn btn-success w-100" href="https://www.booking.com/hotel/pt/quinta-da-fontinha.html" target="_blank" rel="noopener">Reservar estadia</a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Eventos -->
-    <section id="eventos" class="bg-white py-5">
-        <div class="container">
-            <h2 class="fw-bold texto-verde text-center">Eventos</h2>
-            <p class="text-muted text-center mb-4">Celebre connosco os seus momentos mais importantes.</p>
-            <div class="row g-4 text-center">
-                <div class="col-md-4"><div class="card cartao shadow-sm h-100 p-3"><div class="fs-2">💍</div><h3 class="h5 fw-bold">Casamentos</h3><p class="text-muted mb-0">Um cenário campestre e elegante para o grande dia.</p></div></div>
-                <div class="col-md-4"><div class="card cartao shadow-sm h-100 p-3"><div class="fs-2">🎂</div><h3 class="h5 fw-bold">Aniversários</h3><p class="text-muted mb-0">Festas em família com boa comida e muito espaço.</p></div></div>
-                <div class="col-md-4"><div class="card cartao shadow-sm h-100 p-3"><div class="fs-2">🤝</div><h3 class="h5 fw-bold">Encontros</h3><p class="text-muted mb-0">Reuniões e convívios de grupos e empresas.</p></div></div>
+    <section id="eventos" class="container py-5">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <img class="foto rounded shadow" src="https://quintadafontinha.pt/wp-content/uploads/2026/02/resized_DSC06741.jpg" alt="Celebração de casamento na Quinta da Fontinha">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="fw-bold texto-verde">Eventos</h2>
+                <p>Casamentos, batizados e celebrações em família, com menus minhotos e espaço ao ar livre.</p>
+                <ul class="list-group list-group-flush mb-3">
+                    <li class="list-group-item bg-transparent">Casamentos</li>
+                    <li class="list-group-item bg-transparent">Batizados</li>
+                    <li class="list-group-item bg-transparent">Aniversários e convívios</li>
+                </ul>
+                <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalReserva">Pedir reserva</button>
             </div>
         </div>
     </section>
 
     <!-- Contactos -->
-    <section id="contactos" class="container py-5 text-center">
-        <h2 class="fw-bold texto-verde">Contactos</h2>
-        <p class="mb-1">Rua da Fontinha, Lugar de Barrega, Borba da Montanha, 4890-104 Celorico de Basto</p>
-        <p class="fs-5">Telefone: <a class="texto-verde fw-bold text-decoration-none" href="tel:+351916015282">916 015 282</a></p>
-        <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#modalReserva">Pedir reserva</button>
+    <section id="contactos" class="bg-white py-5 text-center">
+        <div class="container">
+            <h2 class="fw-bold texto-verde">Contactos</h2>
+            <p class="mb-1">Rua da Fontinha, Lugar de Barrega, Borba da Montanha, 4890-104 Celorico de Basto</p>
+            <p class="fs-5">Telefone: <a class="texto-verde fw-bold text-decoration-none" href="tel:+351916015282">916 015 282</a></p>
+            <button class="btn btn-success btn-lg me-2" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservar mesa</button>
+            <a class="btn btn-outline-success btn-lg" href="https://www.booking.com/hotel/pt/quinta-da-fontinha.html" target="_blank" rel="noopener">Reservar estadia</a>
+        </div>
     </section>
 
-    <!-- Rodapé -->
     <footer class="verde text-white text-center py-4">
         <p class="fw-bold mb-1">Quinta da Fontinha</p>
         <p class="small mb-0">Rua da Fontinha, Lugar de Barrega, Borba da Montanha, 4890-104 Celorico de Basto · 916 015 282</p>
     </footer>
 
-    <!-- Modal de reserva (Netlify Forms) -->
+    <!-- Modal de reserva de mesa (Netlify Forms) -->
     <div class="modal fade" id="modalReserva" tabindex="-1" aria-labelledby="tituloReserva" aria-hidden="true">
-        <div class="modal-dialog">
+        <div class="modal-dialog modal-lg">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h2 class="modal-title fs-5" id="tituloReserva">Reserva - Quinta da Fontinha</h2>
+                    <h2 class="modal-title fs-5" id="tituloReserva">Reservar mesa - Quinta da Fontinha</h2>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
                 </div>
                 <form name="reserva-fontinha" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
                     <input type="hidden" name="form-name" value="reserva-fontinha">
-                    <!-- Campo escondido anti-spam -->
                     <p class="d-none"><label>Não preencher: <input name="bot-field"></label></p>
                     <div class="modal-body">
-                        <div class="mb-3">
-                            <label class="form-label" for="nome">Nome</label>
-                            <input class="form-control" id="nome" name="nome" type="text" placeholder="O seu nome" required>
-                        </div>
-                        <div class="mb-3">
-                            <label class="form-label" for="telefone">Telefone</label>
-                            <input class="form-control" id="telefone" name="telefone" type="tel" placeholder="9xx xxx xxx" required>
-                        </div>
-                        <div class="row">
-                            <div class="col-md-6 mb-3">
-                                <label class="form-label" for="tipo">Tipo de reserva</label>
-                                <select class="form-select" id="tipo" name="tipo" required>
-                                    <option value="">Escolha...</option>
-                                    <option>Restaurante</option>
-                                    <option>Alojamento</option>
-                                    <option>Evento</option>
-                                </select>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label" for="nome">Nome</label>
+                                <input class="form-control" id="nome" name="nome" type="text" placeholder="O seu nome" required>
                             </div>
-                            <div class="col-md-6 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label" for="telefone">Telefone</label>
+                                <input class="form-control" id="telefone" name="telefone" type="tel" placeholder="9xx xxx xxx" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="email">Email (opcional)</label>
+                                <input class="form-control" id="email" name="email" type="email" placeholder="nome@email.pt">
+                            </div>
+                            <div class="col-md-6">
                                 <label class="form-label" for="pessoas">Número de pessoas</label>
                                 <input class="form-control" id="pessoas" name="pessoas" type="number" min="1" placeholder="2" required>
                             </div>
-                        </div>
-                        <div class="mb-3">
-                            <label class="form-label" for="data">Data</label>
-                            <input class="form-control" id="data" name="data" type="date" required>
-                        </div>
-                        <div class="mb-3">
-                            <label class="form-label" for="mensagem">Mensagem (opcional)</label>
-                            <textarea class="form-control" id="mensagem" name="mensagem" rows="3" placeholder="Algum pedido especial?"></textarea>
+                            <div class="col-md-6">
+                                <label class="form-label" for="data">Data</label>
+                                <input class="form-control" id="data" name="data" type="date" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="hora">Hora</label>
+                                <input class="form-control" id="hora" name="hora" type="time" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="zona">Zona</label>
+                                <select class="form-select" id="zona" name="zona" required>
+                                    <option value="">Escolha...</option>
+                                    <option>Interior</option>
+                                    <option>Esplanada</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="ocasiao">Ocasião</label>
+                                <select class="form-select" id="ocasiao" name="ocasiao">
+                                    <option value="">Sem ocasião especial</option>
+                                    <option>Aniversário</option>
+                                    <option>Casamento</option>
+                                    <option>Batizado</option>
+                                    <option>Negócios</option>
+                                    <option>Outro</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label" for="observacoes">Observações</label>
+                                <textarea class="form-control" id="observacoes" name="observacoes" rows="3" placeholder="Alergias, cadeira de bebé, mesa junto à janela..."></textarea>
+                            </div>
                         </div>
                     </div>
                     <div class="modal-footer">
